@@ -1,0 +1,1 @@
+-- Dashboard module SQL placeholder

@@ -1,0 +1,152 @@
+/* SmartGrocery Login Module Styling */
+
+.login-container {
+    max-width: 460px;
+    margin: auto;
+    width: 100%;
+    padding: 1.5rem;
+}
+
+.login-card {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e2e8f0;
+    padding: 2rem 1.5rem;
+}
+
+.shop-badge {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+    color: #ffffff;
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem auto;
+    font-size: 1.8rem;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.25);
+}
+
+.user-chips-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+}
+
+.user-chip {
+    background: #f1f5f9;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 20px;
+    padding: 0.4rem 0.85rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #334155;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.user-chip:hover {
+    background: #e2e8f0;
+    border-color: #94a3b8;
+}
+
+.user-chip.active {
+    background: #1e3a8a;
+    color: #ffffff;
+    border-color: #1e3a8a;
+    box-shadow: 0 2px 8px rgba(30, 58, 138, 0.3);
+}
+
+.pin-display {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 1.25rem 0 1.5rem 0;
+}
+
+.pin-dot {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid #cbd5e1;
+    background: #ffffff;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.pin-dot.filled {
+    background: #1e3a8a;
+    border-color: #1e3a8a;
+    transform: scale(1.15);
+    box-shadow: 0 0 8px rgba(30, 58, 138, 0.4);
+}
+
+.numpad-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    max-width: 340px;
+    margin: 0 auto;
+}
+
+.numpad-btn {
+    height: 62px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    background: #f8fafc;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.15s ease-in-out;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.numpad-btn:hover {
+    background: #e2e8f0;
+    border-color: #cbd5e1;
+}
+
+.numpad-btn:active {
+    transform: scale(0.95);
+    background: #cbd5e1;
+}
+
+.numpad-btn.btn-action {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+.numpad-btn.btn-clear {
+    color: #dc2626;
+    background: #fef2f2;
+    border-color: #fecaca;
+}
+
+.numpad-btn.btn-clear:hover {
+    background: #fee2e2;
+}
+
+.numpad-btn.btn-backspace {
+    color: #2563eb;
+    background: #eff6ff;
+    border-color: #bfdbfe;
+}
+
+.numpad-btn.btn-backspace:hover {
+    background: #dbeafe;
+}
+
+.status-alert {
+    min-height: 48px;
+    font-size: 0.9rem;
+}
